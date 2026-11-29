@@ -151,3 +151,12 @@ dialog { max-width: min(90vw, 34rem); padding: 1.5rem; border: 0; border-radius:
   section, aside { padding: 1rem; }
   nav a { padding: .5rem .7rem; }
 }
+
+/* Lab 20 Part A: repeat a subtle pattern over a layered header gradient */
+header {
+  background-color: var(--green-dark);
+  background-image: url('../images/pattern.svg'), linear-gradient(125deg, #104d42, #21816a);
+  background-size: 180px 180px, cover;
+  background-position: center, center;
+  background-repeat: repeat, no-repeat;
+}
