@@ -1,8 +1,10 @@
 /* Eden Alemayehu portfolio styles — Chapter 3 Part I */
-/* Lab 15: Shared external stylesheet. */
+/* Lab 15: Shared external stylesheet; later sections build on this cascade. */
 
-/* Lab 16 Part A: consistent portfolio colors */
+/* Lab 16: palette, relative units and typography */
 :root {
+  color-scheme: light;
+  font-size: 16px;
   --ink: #17252a;
   --muted: rgb(83, 102, 107);
   --paper: hsl(140, 18%, 97%);
@@ -12,12 +14,6 @@
   --gold: hsl(39, 76%, 60%);
   --line: #d7e2dc;
 }
-
-/* Lab 16 Part B: base sizing and readable relative type units */
-:root {
-  color-scheme: light;
-  font-size: 16px;
-}
 body {
   margin: 0;
   color: var(--ink);
@@ -26,8 +22,6 @@ body {
   font-size: 1rem;
   line-height: 1.65;
 }
-
-/* Lab 16 Part D: hierarchy and readable text treatment */
 h1, h2, h3 { font-weight: 700; line-height: 1.25; }
 h1 { font-size: 2.5rem; letter-spacing: .01em; }
 h2 { font-size: 1.75rem; }
@@ -39,53 +33,41 @@ code { padding: .1rem .3rem; border-radius: .25rem; background: #edf3ef; }
 pre { overflow-x: auto; padding: 1rem; background: #edf3ef; }
 a { color: var(--green-dark); text-underline-offset: .18em; }
 
-/* Lab 17 Part B: element, grouped and reusable class selectors */
+/* Lab 17: selector types, combinators and intentional specificity */
 * { font-family: inherit; }
 header { color: #fff; text-align: center; }
-.tagline { letter-spacing: .04em; }
+header > h1 { color: #fff; }
+header h1 + img { object-fit: cover; border-radius: 50%; }
+header .tagline { color: #e8f3ee; letter-spacing: .04em; }
 nav a { color: #fff; font-weight: 700; text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
 .btn { color: #fff; background-color: var(--green); border: 1px solid var(--green); }
 .btn-secondary { color: var(--green-dark); background-color: #fff; }
 .hire-me { background-color: var(--gold); border-color: var(--gold); color: var(--ink); }
 .card { background-color: var(--surface); border: 1px solid var(--line); }
-main section h2 { color: var(--green-dark); }
-
-/* Lab 17 Part C: address the existing contact section by ID */
 #contact { color: #fff; background-color: var(--green-dark); }
 #contact h2, #contact a { color: #fff; }
 #contact label { color: #fff; }
-
-/* Lab 17 Part D: select elements through their structural relationships */
-header > h1 { color: #fff; }
-header h1 + img { object-fit: cover; border-radius: 50%; }
+main section h2 { color: var(--green-dark); }
 main > section { background-color: var(--surface); }
-main section > h2 + p { margin-top: .9rem; }
-main section h2 ~ h3 { color: var(--green); }
-
-/* Lab 17 Part E: the more specific navigation state wins over the generic link state */
 header nav a { color: #fff; }
 header nav a:hover { color: var(--gold); }
 main section > h2 { letter-spacing: .01em; }
+main section > h2 + p { margin-top: .9rem; }
+main section h2 ~ h3 { color: var(--green); }
 
-/* Lab 18 Part A: match form fields and marked text by attribute */
+/* Lab 18: attribute selectors, pseudo-classes and pseudo-elements */
 input[type='text'], input[type='email'], input[type='date'], input[type='number'],
 input[type='file'], input[type='color'], input[type='range'], textarea, select {
   font: inherit;
 }
 abbr[title] { text-decoration: underline dotted; cursor: help; }
 [class*='btn'] { cursor: pointer; }
-
-/* Lab 18 Part B: communicate link types and section structure with pseudo-elements */
 a[href^='http']::after { content: ' ↗'; }
 a[href^='mailto:']::after { content: ' ✉'; }
 a[href^='tel:']::after { content: ' ☎'; }
 a[download]::after { content: ' ↓'; }
-blockquote::first-line { color: var(--green-dark); }
-.card h3::before { content: '• '; color: var(--gold); }
-section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid var(--gold); }
-
-/* Lab 18 Part C: link states in LVHA order, interactive states and row positions */
+/* LVHA order: link, visited, hover, active. */
 a:link { text-decoration-thickness: .08em; }
 a:visited { color: #5e4c7b; }
 a:hover { color: #a14e17; }
@@ -93,28 +75,24 @@ a:active { color: #8f321e; }
 .btn:hover, .btn:focus-visible { filter: brightness(.9); }
 .card:hover { box-shadow: 0 .65rem 1.5rem rgba(23, 37, 42, .12); }
 .card:first-child { margin-top: .5rem; }
+blockquote::first-line { color: var(--green-dark); }
+.card h3::before { content: '• '; color: var(--gold); }
+section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid var(--gold); }
 table tbody tr:first-child { font-weight: 600; }
 table tbody tr:nth-child(even) { background-color: #edf3ef; }
 
-/* Lab 19 Part A: reset sizing and center the main page column */
+/* Lab 19: box model, document flow and component spacing */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-main { max-width: 58rem; margin: 0 auto; }
-
-/* Lab 19 Part B: choose display behavior for page and inline controls */
-header, main, footer, section, aside { display: block; }
-nav a, .btn, label { display: inline-block; }
-[hidden] { display: none; }
-
-/* Lab 19 Part C: spacing, borders and form/table component styling */
+header, main, footer { display: block; }
 header { padding: 2.5rem 1.25rem 1.75rem; }
 header h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); }
 header p { margin: .5rem 0 1rem; }
 header img { max-width: 100%; height: auto; }
-main { padding: 1.5rem 1.25rem 3rem; }
-section, aside { margin: 1.5rem 0; padding: 1.5rem; }
+main { max-width: 58rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+section, aside { display: block; margin: 1.5rem 0; padding: 1.5rem; }
 nav { margin-top: 1.25rem; }
-nav a, .btn { margin: .25rem; padding: .6rem 1rem; border-radius: .45rem; }
+nav a, .btn { display: inline-block; margin: .25rem; padding: .6rem 1rem; border-radius: .45rem; }
 .card { margin: 1rem 0; padding: 1.25rem; border-radius: .65rem; }
 .card img, main img, video, iframe { max-width: 100%; height: auto; }
 .card img { display: block; margin: .8rem auto; border-radius: .5rem; }
@@ -122,7 +100,7 @@ header h1 + img { width: 8rem; height: 8rem; }
 #contact { border: 0; }
 fieldset { margin: 1rem 0; padding: 1rem; border: 1px solid rgba(255, 255, 255, .5); border-radius: .5rem; }
 legend { padding: 0 .4rem; font-weight: 700; }
-label { margin: .35rem 0; font-weight: 600; }
+label { display: inline-block; margin: .35rem 0; font-weight: 600; }
 input[type='text'], input[type='email'], input[type='date'], input[type='number'],
 input[type='file'], input[type='color'], input[type='range'], textarea, select {
   display: block;
@@ -145,6 +123,10 @@ li { margin: .25rem 0; }
 .list-square { list-style-type: square; }
 .list-circle { list-style-type: circle; }
 dialog { max-width: min(90vw, 34rem); padding: 1.5rem; border: 0; border-radius: .75rem; box-shadow: 0 1rem 3rem rgba(0, 0, 0, .25); }
+dialog::backdrop { background-color: rgba(10, 30, 28, .65); }
+footer { padding: 1.25rem; text-align: center; }
+footer p { margin: 0; }
+[hidden] { display: none; }
 @media (max-width: 36rem) {
   header { padding-top: 1.75rem; }
   main { padding: .75rem .75rem 2rem; }
@@ -152,7 +134,7 @@ dialog { max-width: min(90vw, 34rem); padding: 1.5rem; border: 0; border-radius:
   nav a { padding: .5rem .7rem; }
 }
 
-/* Lab 20 Part A: repeat a subtle pattern over a layered header gradient */
+/* Lab 20: layered backgrounds, gradients and image opacity */
 header {
   background-color: var(--green-dark);
   background-image: url('../images/pattern.svg'), linear-gradient(125deg, #104d42, #21816a);
@@ -160,11 +142,10 @@ header {
   background-position: center, center;
   background-repeat: repeat, no-repeat;
 }
-
-/* Lab 20 Part B: keep the higher-specificity header copy rules readable over the gradient */
-header .tagline { color: #e8f3ee; }
-
-/* Lab 20 Part C: overlay a translucent green layer on the contact background */
+aside, .card blockquote {
+  background-color: #f8fbf8;
+  background-image: radial-gradient(ellipse at top left, rgba(231, 174, 75, .18), transparent 72%);
+}
 #contact {
   background-color: var(--green-dark);
   background-image: linear-gradient(rgba(16, 77, 66, .91), rgba(16, 77, 66, .91)), url('../images/contact-bg.svg');
@@ -172,12 +153,11 @@ header .tagline { color: #e8f3ee; }
   background-position: center;
   background-repeat: no-repeat;
 }
-
-/* Lab 20 Part D: complete the quote, footer and open-dialog surfaces */
-aside, .card blockquote {
-  background-color: #f8fbf8;
-  background-image: radial-gradient(ellipse at top left, rgba(231, 174, 75, .18), transparent 72%);
-}
 footer { color: #e8f3ee; background-color: #142b2b; }
-dialog::backdrop { background-color: rgba(10, 30, 28, .65); }
+article img, .connect-banner { opacity: .9; transition: opacity .2s ease; }
+article img:hover, .connect-banner:hover { opacity: 1; }
 dialog::backdrop { background-image: linear-gradient(rgba(10, 30, 28, .7), rgba(10, 30, 28, .7)); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms; }
+}
