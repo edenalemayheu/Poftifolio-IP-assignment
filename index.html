@@ -18,13 +18,13 @@
     <canvas id="logo" width="120" height="120">Eden Alemayehu logo</canvas>
     <h1>Eden Alemayehu</h1>
     <img src="images/profile.jpg" alt="Portrait of Eden against a programming themed background" title="Eden Alemayehu" width="200" height="200">
-    <p>Software Engineering student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>, building things with code and enjoying debugging at midnight.</p>
-    <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+    <p class="tagline">Software Engineering student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>, building things with code and enjoying debugging at midnight.</p>
+    <button class="btn hire-me" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
     <dialog id="hireDialog">
       <h2>Available for internships</h2>
       <p>I am interested in internships and freelance web projects.</p>
       <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-      <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+      <button class="btn btn-secondary" type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
     </dialog>
     <nav>
       <a href="#about">About</a> |
@@ -120,27 +120,27 @@
     </section>
     <section id="projects">
       <h2>Projects</h2>
-      <article>
+      <article class="card">
         <h3>Rental House Availability &amp; Price Checker</h3>
         <img src="images/project-rental-house.png" alt="Preview card naming Rental House Availability &amp; Price Checker and its project technologies" width="400" height="250">
         <p>C++ project using object-oriented programming and file handling.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Smart Study Planner</h3>
         <img src="images/project-study-planner.png" alt="Preview card naming Smart Study Planner and its project technologies" width="400" height="250">
         <p>HTML, CSS, and JavaScript web app for organizing study priorities and schedules.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Bus Reservation System</h3>
         <img src="images/project-bus-reservation.png" alt="Preview card naming Bus Reservation System and its project technologies" width="400" height="250">
         <p>C++ console app for seat selection, bookings, reservation records, and file handling.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Rental System Database</h3>
         <img src="images/project-rental-database.png" alt="Preview card naming Rental System Database and its project technologies" width="400" height="250">
         <p>Group project where I designed MySQL entities, relationships, and queries.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>My First Program</h3>
         <p>A short Python loop shows how a repeated task can be expressed in code:</p>
         <pre><code>for i in range(3):
@@ -298,8 +298,8 @@ int main() {
           <input type="checkbox" id="copy" name="copy" value="yes">
           <label for="copy">Send me a copy of this message</label>
         </fieldset>
-        <button type="submit">Send Message</button>
-        <button type="reset">Clear</button>
+        <button class="btn" type="submit">Send Message</button>
+        <button class="btn btn-secondary" type="reset">Clear</button>
       </form>
     </section>
   </main>
