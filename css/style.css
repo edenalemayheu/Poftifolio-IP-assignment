@@ -163,3 +163,12 @@ header {
 
 /* Lab 20 Part B: keep the higher-specificity header copy rules readable over the gradient */
 header .tagline { color: #e8f3ee; }
+
+/* Lab 20 Part C: overlay a translucent green layer on the contact background */
+#contact {
+  background-color: var(--green-dark);
+  background-image: linear-gradient(rgba(16, 77, 66, .91), rgba(16, 77, 66, .91)), url('../images/contact-bg.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
