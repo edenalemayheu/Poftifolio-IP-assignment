@@ -12,3 +12,15 @@
   --gold: hsl(39, 76%, 60%);
   --line: #d7e2dc;
 }
+
+/* Lab 16 Part B: base sizing and readable relative type units */
+:root {
+  color-scheme: light;
+  font-size: 16px;
+}
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 1rem;
+  line-height: 1.65;
+}
