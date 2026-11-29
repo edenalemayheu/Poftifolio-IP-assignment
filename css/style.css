@@ -61,3 +61,8 @@ header h1 + img { object-fit: cover; border-radius: 50%; }
 main > section { background-color: var(--surface); }
 main section > h2 + p { margin-top: .9rem; }
 main section h2 ~ h3 { color: var(--green); }
+
+/* Lab 17 Part E: the more specific navigation state wins over the generic link state */
+header nav a { color: #fff; }
+header nav a:hover { color: var(--gold); }
+main section > h2 { letter-spacing: .01em; }
