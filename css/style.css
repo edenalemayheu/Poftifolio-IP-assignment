@@ -74,3 +74,12 @@ input[type='file'], input[type='color'], input[type='range'], textarea, select {
 }
 abbr[title] { text-decoration: underline dotted; cursor: help; }
 [class*='btn'] { cursor: pointer; }
+
+/* Lab 18 Part B: communicate link types and section structure with pseudo-elements */
+a[href^='http']::after { content: ' ↗'; }
+a[href^='mailto:']::after { content: ' ✉'; }
+a[href^='tel:']::after { content: ' ☎'; }
+a[download]::after { content: ' ↓'; }
+blockquote::first-line { color: var(--green-dark); }
+.card h3::before { content: '• '; color: var(--gold); }
+section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid var(--gold); }
