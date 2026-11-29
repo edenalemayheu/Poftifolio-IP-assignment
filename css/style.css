@@ -66,3 +66,11 @@ main section h2 ~ h3 { color: var(--green); }
 header nav a { color: #fff; }
 header nav a:hover { color: var(--gold); }
 main section > h2 { letter-spacing: .01em; }
+
+/* Lab 18 Part A: match form fields and marked text by attribute */
+input[type='text'], input[type='email'], input[type='date'], input[type='number'],
+input[type='file'], input[type='color'], input[type='range'], textarea, select {
+  font: inherit;
+}
+abbr[title] { text-decoration: underline dotted; cursor: help; }
+[class*='btn'] { cursor: pointer; }
