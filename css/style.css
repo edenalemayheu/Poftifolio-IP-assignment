@@ -54,3 +54,10 @@ main section h2 { color: var(--green-dark); }
 #contact { color: #fff; background-color: var(--green-dark); }
 #contact h2, #contact a { color: #fff; }
 #contact label { color: #fff; }
+
+/* Lab 17 Part D: select elements through their structural relationships */
+header > h1 { color: #fff; }
+header h1 + img { object-fit: cover; border-radius: 50%; }
+main > section { background-color: var(--surface); }
+main section > h2 + p { margin-top: .9rem; }
+main section h2 ~ h3 { color: var(--green); }
