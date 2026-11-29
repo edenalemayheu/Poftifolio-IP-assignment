@@ -19,6 +19,7 @@
   font-size: 16px;
 }
 body {
+  margin: 0;
   color: var(--ink);
   background: var(--paper);
   font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
@@ -94,3 +95,8 @@ a:active { color: #8f321e; }
 .card:first-child { margin-top: .5rem; }
 table tbody tr:first-child { font-weight: 600; }
 table tbody tr:nth-child(even) { background-color: #edf3ef; }
+
+/* Lab 19 Part A: reset sizing and center the main page column */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+main { max-width: 58rem; margin: 0 auto; }
