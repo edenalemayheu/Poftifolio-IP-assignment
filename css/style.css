@@ -100,3 +100,8 @@ table tbody tr:nth-child(even) { background-color: #edf3ef; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 main { max-width: 58rem; margin: 0 auto; }
+
+/* Lab 19 Part B: choose display behavior for page and inline controls */
+header, main, footer, section, aside { display: block; }
+nav a, .btn, label { display: inline-block; }
+[hidden] { display: none; }
