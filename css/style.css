@@ -160,3 +160,6 @@ header {
   background-position: center, center;
   background-repeat: repeat, no-repeat;
 }
+
+/* Lab 20 Part B: keep the higher-specificity header copy rules readable over the gradient */
+header .tagline { color: #e8f3ee; }
