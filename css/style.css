@@ -21,6 +21,7 @@
 body {
   color: var(--ink);
   background: var(--paper);
+  font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.65;
 }
