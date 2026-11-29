@@ -172,3 +172,12 @@ header .tagline { color: #e8f3ee; }
   background-position: center;
   background-repeat: no-repeat;
 }
+
+/* Lab 20 Part D: complete the quote, footer and open-dialog surfaces */
+aside, .card blockquote {
+  background-color: #f8fbf8;
+  background-image: radial-gradient(ellipse at top left, rgba(231, 174, 75, .18), transparent 72%);
+}
+footer { color: #e8f3ee; background-color: #142b2b; }
+dialog::backdrop { background-color: rgba(10, 30, 28, .65); }
+dialog::backdrop { background-image: linear-gradient(rgba(10, 30, 28, .7), rgba(10, 30, 28, .7)); }
