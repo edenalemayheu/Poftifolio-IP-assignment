@@ -25,3 +25,15 @@ body {
   font-size: 1rem;
   line-height: 1.65;
 }
+
+/* Lab 16 Part D: hierarchy and readable text treatment */
+h1, h2, h3 { font-weight: 700; line-height: 1.25; }
+h1 { font-size: 2.5rem; letter-spacing: .01em; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.25rem; }
+p { margin: .65rem 0; }
+blockquote { color: var(--muted); font-size: 1.15rem; font-style: italic; }
+code, pre { font-family: Consolas, 'Courier New', monospace; }
+code { padding: .1rem .3rem; border-radius: .25rem; background: #edf3ef; }
+pre { overflow-x: auto; padding: 1rem; background: #edf3ef; }
+a { color: var(--green-dark); text-underline-offset: .18em; }
