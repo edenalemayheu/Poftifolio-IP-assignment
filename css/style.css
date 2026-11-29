@@ -140,6 +140,10 @@ textarea { resize: vertical; }
 table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
 th, td { padding: .65rem; border: 1px solid var(--line); text-align: left; }
 thead { color: #fff; background-color: var(--green-dark); }
+ul { padding-left: 1.4rem; }
+li { margin: .25rem 0; }
+.list-square { list-style-type: square; }
+.list-circle { list-style-type: circle; }
 dialog { max-width: min(90vw, 34rem); padding: 1.5rem; border: 0; border-radius: .75rem; box-shadow: 0 1rem 3rem rgba(0, 0, 0, .25); }
 @media (max-width: 36rem) {
   header { padding-top: 1.75rem; }
