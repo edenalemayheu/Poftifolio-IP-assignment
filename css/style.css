@@ -105,3 +105,45 @@ main { max-width: 58rem; margin: 0 auto; }
 header, main, footer, section, aside { display: block; }
 nav a, .btn, label { display: inline-block; }
 [hidden] { display: none; }
+
+/* Lab 19 Part C: spacing, borders and form/table component styling */
+header { padding: 2.5rem 1.25rem 1.75rem; }
+header h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); }
+header p { margin: .5rem 0 1rem; }
+header img { max-width: 100%; height: auto; }
+main { padding: 1.5rem 1.25rem 3rem; }
+section, aside { margin: 1.5rem 0; padding: 1.5rem; }
+nav { margin-top: 1.25rem; }
+nav a, .btn { margin: .25rem; padding: .6rem 1rem; border-radius: .45rem; }
+.card { margin: 1rem 0; padding: 1.25rem; border-radius: .65rem; }
+.card img, main img, video, iframe { max-width: 100%; height: auto; }
+.card img { display: block; margin: .8rem auto; border-radius: .5rem; }
+header h1 + img { width: 8rem; height: 8rem; }
+#contact { border: 0; }
+fieldset { margin: 1rem 0; padding: 1rem; border: 1px solid rgba(255, 255, 255, .5); border-radius: .5rem; }
+legend { padding: 0 .4rem; font-weight: 700; }
+label { margin: .35rem 0; font-weight: 600; }
+input[type='text'], input[type='email'], input[type='date'], input[type='number'],
+input[type='file'], input[type='color'], input[type='range'], textarea, select {
+  display: block;
+  width: 100%;
+  max-width: 38rem;
+  margin: .3rem 0 1rem;
+  padding: .65rem;
+  border: 1px solid #b8c9c0;
+  border-radius: .35rem;
+  background-color: #fff;
+}
+input[type='radio'], input[type='checkbox'] { display: inline; width: auto; }
+input:focus, textarea:focus, select:focus { outline: 3px solid rgba(231, 174, 75, .55); border-color: var(--green); }
+textarea { resize: vertical; }
+table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
+th, td { padding: .65rem; border: 1px solid var(--line); text-align: left; }
+thead { color: #fff; background-color: var(--green-dark); }
+dialog { max-width: min(90vw, 34rem); padding: 1.5rem; border: 0; border-radius: .75rem; box-shadow: 0 1rem 3rem rgba(0, 0, 0, .25); }
+@media (max-width: 36rem) {
+  header { padding-top: 1.75rem; }
+  main { padding: .75rem .75rem 2rem; }
+  section, aside { padding: 1rem; }
+  nav a { padding: .5rem .7rem; }
+}
