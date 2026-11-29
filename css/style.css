@@ -83,3 +83,14 @@ a[download]::after { content: ' ↓'; }
 blockquote::first-line { color: var(--green-dark); }
 .card h3::before { content: '• '; color: var(--gold); }
 section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid var(--gold); }
+
+/* Lab 18 Part C: link states in LVHA order, interactive states and row positions */
+a:link { text-decoration-thickness: .08em; }
+a:visited { color: #5e4c7b; }
+a:hover { color: #a14e17; }
+a:active { color: #8f321e; }
+.btn:hover, .btn:focus-visible { filter: brightness(.9); }
+.card:hover { box-shadow: 0 .65rem 1.5rem rgba(23, 37, 42, .12); }
+.card:first-child { margin-top: .5rem; }
+table tbody tr:first-child { font-weight: 600; }
+table tbody tr:nth-child(even) { background-color: #edf3ef; }
