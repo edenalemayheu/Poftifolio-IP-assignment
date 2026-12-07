@@ -25,8 +25,8 @@
 }
 body {
   margin: 0;
-  color: var(--ink);
-  background: var(--paper);
+  color: var(--text-dark);
+  background: var(--bg-body);
   font-family: 'Outfit', system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.65;
@@ -38,11 +38,11 @@ h3 { font-size: 1.25rem; }
 h1, h2, h3, h4, blockquote, q { font-family: 'Playfair Display', Georgia, serif; }
 h1 em { font-family: 'Dancing Script', cursive; font-size: 1.15em; font-style: italic; color: var(--gold); }
 p { margin: .65rem 0; }
-blockquote { color: var(--muted); font-size: 1.15rem; font-style: italic; }
+blockquote { color: var(--text-light); font-size: 1.15rem; font-style: italic; }
 code, pre { font-family: Consolas, 'Courier New', monospace; }
 code { padding: .1rem .3rem; border-radius: .25rem; background: #edf3ef; }
 pre { overflow-x: auto; padding: 1rem; background: #edf3ef; }
-a { color: var(--green-dark); text-underline-offset: .18em; }
+a { color: var(--accent); text-underline-offset: .18em; }
 
 /* Lab 17: selector types, combinators and intentional specificity */
 * { font-family: inherit; }
@@ -59,13 +59,14 @@ nav a:hover, nav a:focus-visible { text-decoration: underline; }
 #contact { color: #fff; background-color: var(--green-dark); }
 #contact h2, #contact a { color: #fff; }
 #contact label { color: #fff; }
-main section h2 { color: var(--green-dark); }
-main > section { background-color: var(--surface); }
+main section h2 { color: var(--primary); }
+main > section { background-color: var(--bg-body); }
+main > section:nth-of-type(even) { background-color: var(--bg-soft); }
 nav a:link, nav a:visited { color: #fff5f0; }
 nav a:hover, nav a:active { color: var(--gold); }
 main section > h2 { letter-spacing: .01em; }
 main section > h2 + p { margin-top: .9rem; }
-main section h2 ~ h3 { color: var(--green); }
+main section h2 ~ h3 { color: var(--accent); }
 
 /* Lab 18: attribute selectors, pseudo-classes and pseudo-elements */
 input[type='text'], input[type='email'], input[type='date'], input[type='number'],
@@ -87,11 +88,11 @@ a:active { color: #8f321e; }
 .btn-secondary:hover, .btn-secondary:focus-visible { background-color: var(--blush); color: var(--accent); }
 .card:hover { box-shadow: 0 .65rem 1.5rem rgba(23, 37, 42, .12); }
 .card:first-child { margin-top: .5rem; }
-blockquote::first-line { color: var(--green-dark); }
+blockquote::first-line { color: var(--primary); }
 .card h3::before { content: '• '; color: var(--gold); }
-section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid var(--gold); }
+section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid transparent; border-image: linear-gradient(90deg, var(--accent-2), var(--gold)) 1; }
 table tbody tr:first-child { font-weight: 600; }
-table tbody tr:nth-child(even) { background-color: #edf3ef; }
+table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
 
 /* Lab 19: box model, document flow and component spacing */
 * { box-sizing: border-box; }
@@ -155,8 +156,8 @@ header {
   background-repeat: repeat, no-repeat, no-repeat, no-repeat;
 }
 aside, .card blockquote {
-  background-color: #f8fbf8;
-  background-image: radial-gradient(ellipse at top left, rgba(231, 174, 75, .18), transparent 72%);
+  background-color: var(--bg-soft);
+  background-image: radial-gradient(ellipse at top left, rgba(246, 178, 107, .18), transparent 72%);
 }
 #contact {
   background-color: var(--green-dark);
