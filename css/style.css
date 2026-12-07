@@ -37,7 +37,7 @@ a { color: var(--green-dark); text-underline-offset: .18em; }
 * { font-family: inherit; }
 header { color: #fff; text-align: center; }
 header > h1 { color: #fff; }
-header h1 + img { object-fit: cover; border-radius: 50%; }
+header img { object-fit: cover; border-radius: 50%; }
 header .tagline { color: #e8f3ee; letter-spacing: .04em; }
 nav a { color: #fff; font-weight: 700; text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
@@ -96,7 +96,7 @@ nav a, .btn { display: inline-block; margin: .25rem; padding: .6rem 1rem; border
 .card { margin: 1rem 0; padding: 1.25rem; border-radius: .65rem; }
 .card img, main img, video, iframe { max-width: 100%; height: auto; }
 .card img { display: block; margin: .8rem auto; border-radius: .5rem; }
-header h1 + img { width: 8rem; height: 8rem; }
+header img { width: 8rem; height: 8rem; }
 #contact { border: 0; }
 fieldset { margin: 1rem 0; padding: 1rem; border: 1px solid rgba(255, 255, 255, .5); border-radius: .5rem; }
 legend { padding: 0 .4rem; font-weight: 700; }
