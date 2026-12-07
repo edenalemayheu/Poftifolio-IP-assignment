@@ -286,3 +286,8 @@ footer p {
   background-color: white;
   border: 1px solid #d5dde8;
 }
+.skill-level {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
