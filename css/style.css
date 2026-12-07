@@ -91,6 +91,7 @@ a:active { color: #8f321e; }
 .card:first-child { margin-top: .5rem; }
 blockquote::first-line { color: var(--primary); }
 .card h3::before { content: '• '; color: var(--gold); }
+mark { background: rgba(246, 178, 107, .35); color: inherit; border-bottom: 2px solid var(--gold); }
 section h2::after { content: ''; display: block; width: 3rem; margin-top: .4rem; border-bottom: 3px solid transparent; border-image: linear-gradient(90deg, var(--accent-2), var(--gold)) 1; }
 table tbody tr:first-child { font-weight: 600; }
 table tbody tr:nth-child(even) { background-color: var(--bg-soft); }
@@ -211,8 +212,9 @@ a.back-to-top {
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
-  background-color: hsl(37, 91%, 55%);
-  color: #22313f;
+  background-color: var(--blush);
+  color: var(--primary);
+  border: 1px solid rgba(184, 50, 102, .25);
   padding: 0.5rem 1rem;
   font-weight: 600;
 }
@@ -229,6 +231,7 @@ a.back-to-top {
   padding: 0.2rem 0.6rem;
   border-radius: 1rem;
 }
+.badge:hover { background-color: var(--accent-2); color: #fff; }
 body > nav {
   z-index: 100;
 }
@@ -298,9 +301,15 @@ footer p {
 .contact-links p {
   margin: 0;
   padding: 0.4rem 0.8rem;
-  background-color: white;
-  border: 1px solid #d5dde8;
+  background-color: var(--blush);
+  color: var(--primary);
+  border: 1px solid rgba(184, 50, 102, .25);
 }
+.contact-links p a { color: var(--primary); }
+.contact-links p:hover,
+.contact-links p:hover a { background-color: var(--accent-2); color: #fff; }
+#contact .contact-links p a { color: var(--primary); }
+#contact .contact-links p:hover a { color: #fff; }
 .skill-level {
   display: flex;
   align-items: center;
