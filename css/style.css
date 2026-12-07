@@ -26,7 +26,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+  font-family: 'Outfit', system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.65;
 }
@@ -34,6 +34,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; }
 h1 { font-size: 2.5rem; letter-spacing: .01em; }
 h2 { font-size: 1.75rem; }
 h3 { font-size: 1.25rem; }
+h1, h2, h3, h4, blockquote, q { font-family: 'Playfair Display', Georgia, serif; }
+h1 em { font-family: 'Dancing Script', cursive; font-size: 1.15em; font-style: italic; color: var(--gold); }
 p { margin: .65rem 0; }
 blockquote { color: var(--muted); font-size: 1.15rem; font-style: italic; }
 code, pre { font-family: Consolas, 'Courier New', monospace; }
@@ -43,10 +45,10 @@ a { color: var(--green-dark); text-underline-offset: .18em; }
 
 /* Lab 17: selector types, combinators and intentional specificity */
 * { font-family: inherit; }
-header { color: #fff; text-align: center; }
-header > h1 { color: #fff; }
+header { color: #fff5f0; text-align: center; }
+header > h1 { color: #fff5f0; }
 header img { object-fit: cover; border-radius: 50%; }
-header .tagline { color: #e8f3ee; letter-spacing: .04em; }
+header .tagline { color: #fff5f0; letter-spacing: .04em; }
 nav a { color: #fff; font-weight: 700; text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
 .btn { color: #fff; background-color: var(--green); border: 1px solid var(--green); }
@@ -144,11 +146,11 @@ footer p { margin: 0; }
 
 /* Lab 20: layered backgrounds, gradients and image opacity */
 header {
-  background-color: var(--green-dark);
-  background-image: url('../images/pattern.svg'), linear-gradient(125deg, #104d42, #21816a);
-  background-size: 180px 180px, cover;
-  background-position: center, center;
-  background-repeat: repeat, no-repeat;
+  background-color: var(--hero-a);
+  background-image: url('../images/pattern.svg'), radial-gradient(55% 70% at 85% 20%, rgba(255, 217, 224, .45), transparent 70%), radial-gradient(50% 60% at 92% 90%, rgba(246, 178, 107, .55), transparent 70%), linear-gradient(120deg, var(--hero-a) 0%, var(--hero-b) 55%, var(--hero-c) 100%);
+  background-size: 180px 180px, cover, cover, cover;
+  background-position: center, center, center, center;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat;
 }
 aside, .card blockquote {
   background-color: #f8fbf8;
