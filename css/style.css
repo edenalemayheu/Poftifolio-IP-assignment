@@ -57,7 +57,7 @@ nav a:hover, nav a:focus-visible { text-decoration: underline; }
 .btn-secondary { color: var(--accent); background-color: var(--bg-white); border: 2px solid var(--accent); }
 .hire-me { background-color: var(--gold); border-color: var(--gold); color: var(--text-on-gold); }
 .card { background-color: var(--bg-white); border: 1px solid var(--line); border-top: 4px solid var(--accent); }
-#contact { color: #fff; background-color: var(--green-dark); }
+#contact { color: #fff5f0; background-color: var(--accent); }
 #contact h2, #contact a { color: #fff; }
 #contact label { color: #fff; }
 main section h2 { color: var(--primary); }
@@ -162,13 +162,14 @@ aside, .card blockquote {
   background-image: radial-gradient(ellipse at top left, rgba(246, 178, 107, .18), transparent 72%);
 }
 #contact {
-  background-color: var(--green-dark);
-  background-image: linear-gradient(rgba(16, 77, 66, .91), rgba(16, 77, 66, .91)), url('../images/contact-bg.svg');
+  background-color: var(--accent);
+  background-image: linear-gradient(135deg, var(--accent), var(--coral));
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
-footer { color: #e8f3ee; background-color: #142b2b; }
+footer { color: var(--bg-body); background-color: var(--primary); }
+footer a:hover { color: var(--gold); }
 article img, .connect-banner { opacity: .9; transition: opacity .2s ease; }
 article img:hover, .connect-banner:hover { opacity: 1; }
 dialog::backdrop { background-image: linear-gradient(rgba(10, 30, 28, .7), rgba(10, 30, 28, .7)); }
