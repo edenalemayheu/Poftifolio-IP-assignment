@@ -157,10 +157,10 @@ footer p { margin: 0; }
 /* Lab 20: layered backgrounds, gradients and image opacity */
 header {
   background-color: var(--hero-a);
-  background-image: url('../images/pattern.svg'), radial-gradient(55% 70% at 85% 20%, rgba(255, 217, 224, .45), transparent 70%), radial-gradient(50% 60% at 92% 90%, rgba(246, 178, 107, .55), transparent 70%), linear-gradient(120deg, var(--hero-a) 0%, var(--hero-b) 55%, var(--hero-c) 100%);
-  background-size: 180px 180px, cover, cover, cover;
-  background-position: center, center, center, center;
-  background-repeat: repeat, no-repeat, no-repeat, no-repeat;
+  background-image: url('../images/pattern.svg'), linear-gradient(rgba(59, 28, 44, .6), rgba(59, 28, 44, .6)), radial-gradient(55% 70% at 85% 20%, rgba(255, 217, 224, .45), transparent 70%), radial-gradient(50% 60% at 92% 90%, rgba(246, 178, 107, .55), transparent 70%), linear-gradient(120deg, var(--hero-a) 0%, var(--hero-b) 55%, var(--hero-c) 100%);
+  background-size: 180px 180px, cover, cover, cover, cover;
+  background-position: center, center, center, center, center;
+  background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
 }
 aside, .card blockquote {
   background-color: var(--bg-soft);
