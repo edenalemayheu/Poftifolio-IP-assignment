@@ -327,37 +327,43 @@ int main() {
   <script>
     const canvas = document.getElementById('logo');
     const ctx = canvas.getContext('2d');
-
-    ctx.fillStyle = "#1f5fa8";
-    ctx.fillRect(0, 0, 120, 120);
-
-    ctx.beginPath();
-    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-    ctx.fillStyle = "white";
-    ctx.fill();
-
-    ctx.fillStyle = "#1f5fa8";
-    ctx.font = "bold 36px Arial";
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-    ctx.fillText("EA", 60, 62);
+    const palette = getComputedStyle(document.documentElement);
 
     const chart = document.getElementById('chart');
     const chartCtx = chart.getContext('2d');
 
-    chartCtx.fillStyle = "#1f5fa8";
-    chartCtx.fillRect(25, 130 - 66, 40, 66);
-    chartCtx.fillRect(90, 130 - 78, 40, 78);
-    chartCtx.fillRect(155, 130 - 36, 40, 36);
-    chartCtx.fillRect(220, 130 - 78, 40, 78);
+    document.fonts.ready.then(() => {
+      ctx.fillStyle = palette.getPropertyValue('--primary').trim();
+      ctx.fillRect(0, 0, 120, 120);
 
-    chartCtx.fillStyle = "#000000";
-    chartCtx.font = "12px Arial";
-    chartCtx.textAlign = "center";
-    chartCtx.fillText("HTML", 45, 145);
-    chartCtx.fillText("Python", 110, 145);
-    chartCtx.fillText("JavaScript", 175, 145);
-    chartCtx.fillText("C++", 240, 145);
+      ctx.beginPath();
+      ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+      ctx.fillStyle = palette.getPropertyValue('--bg-body').trim();
+      ctx.fill();
+
+      ctx.fillStyle = palette.getPropertyValue('--accent').trim();
+      ctx.font = "bold 36px 'Playfair Display', serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("EA", 60, 62);
+
+      chartCtx.fillStyle = palette.getPropertyValue('--accent').trim();
+      chartCtx.fillRect(25, 130 - 66, 40, 66);
+      chartCtx.fillStyle = palette.getPropertyValue('--coral').trim();
+      chartCtx.fillRect(90, 130 - 78, 40, 78);
+      chartCtx.fillStyle = palette.getPropertyValue('--gold').trim();
+      chartCtx.fillRect(155, 130 - 36, 40, 36);
+      chartCtx.fillStyle = palette.getPropertyValue('--lilac').trim();
+      chartCtx.fillRect(220, 130 - 78, 40, 78);
+
+      chartCtx.fillStyle = palette.getPropertyValue('--text-dark').trim();
+      chartCtx.font = "12px 'Outfit', sans-serif";
+      chartCtx.textAlign = "center";
+      chartCtx.fillText("HTML", 45, 145);
+      chartCtx.fillText("Python", 110, 145);
+      chartCtx.fillText("JavaScript", 175, 145);
+      chartCtx.fillText("C++", 240, 145);
+    });
   </script>
   <a href="#top" class="back-to-top">↑ Top</a>
 </body>
