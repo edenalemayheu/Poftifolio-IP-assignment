@@ -5,14 +5,22 @@
 :root {
   color-scheme: light;
   font-size: 16px;
-  --ink: #17252a;
-  --muted: rgb(83, 102, 107);
-  --paper: hsl(140, 18%, 97%);
-  --surface: #ffffff;
-  --green: #166b59;
-  --green-dark: #104d42;
-  --gold: hsl(39, 76%, 60%);
-  --line: #d7e2dc;
+  --primary: #7a1f4b;
+  --accent: #b83266;
+  --accent-2: #e8607a;
+  --gold: #f6b26b;
+  --coral: #f2845c;
+  --lilac: #c9a7eb;
+  --blush: #ffd9e0;
+  --text-dark: #3b1c2c;
+  --text-light: #7a5566;
+  --bg-body: #fff5f0;
+  --bg-white: #fffdfb;
+  --bg-soft: #ffe9e4;
+  --line: rgba(122, 31, 75, .14);
+  --hero-a: #6b1a45;
+  --hero-b: #b83266;
+  --hero-c: #f08a6b;
 }
 body {
   margin: 0;
