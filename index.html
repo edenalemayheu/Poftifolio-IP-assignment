@@ -16,16 +16,18 @@
 <body>
   <header id="top">
     <canvas id="logo" width="120" height="120">Eden Alemayehu logo</canvas>
-    <h1>Eden Alemayehu</h1>
     <img src="images/profile.jpg" alt="Portrait of Eden against a programming themed background" title="Eden Alemayehu" width="200" height="200">
-    <p class="tagline">Software Engineering student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>, building things with code and enjoying debugging at midnight.</p>
-    <button class="btn hire-me" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-    <dialog id="hireDialog">
-      <h2>Available for internships</h2>
-      <p>I am interested in internships and freelance web projects.</p>
-      <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-      <button class="btn btn-secondary" type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-    </dialog>
+    <div class="hero-text">
+      <h1>Eden Alemayehu</h1>
+      <p class="tagline">Software Engineering student at <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>, building things with code and enjoying debugging at midnight.</p>
+      <button class="btn hire-me" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+      <dialog id="hireDialog">
+        <h2>Available for internships</h2>
+        <p>I am interested in internships and freelance web projects.</p>
+        <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+        <button class="btn btn-secondary" type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+      </dialog>
+    </div>
   </header>
   <nav>
     <a href="#about">About</a> |
