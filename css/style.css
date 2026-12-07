@@ -236,3 +236,7 @@ a.back-to-top {
   border: 1px solid #d5dde8;
   text-align: center;
 }
+nav a:hover {
+  position: relative;
+  top: -3px;
+}
