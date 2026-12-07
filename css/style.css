@@ -86,8 +86,8 @@ a:link { text-decoration-thickness: .08em; }
 a:visited { color: var(--accent); }
 a:hover { color: var(--coral); }
 a:active { color: var(--primary); }
-.btn:hover, .btn:focus-visible { background-color: var(--coral); border-color: var(--coral); color: #fff5f0; }
-.btn-secondary:hover, .btn-secondary:focus-visible { background-color: var(--blush); color: var(--accent); }
+.btn:hover, .btn:focus-visible { background-color: var(--coral); border-color: var(--coral); color: var(--text-dark); }
+.btn-secondary:hover, .btn-secondary:focus-visible { background-color: var(--blush); color: var(--text-dark); }
 .card:hover { box-shadow: 0 .65rem 1.5rem var(--shadow); }
 .card:first-child { margin-top: .5rem; }
 blockquote::first-line { color: var(--primary); }
@@ -168,7 +168,7 @@ aside, .card blockquote {
 }
 #contact {
   background-color: var(--accent);
-  background-image: linear-gradient(135deg, var(--accent), var(--coral));
+  background-image: linear-gradient(rgba(59, 28, 44, .4), rgba(59, 28, 44, .4)), linear-gradient(135deg, var(--accent), var(--coral));
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -237,7 +237,7 @@ a.back-to-top {
   padding: 0.2rem 0.6rem;
   border-radius: 1rem;
 }
-.badge:hover { background-color: var(--accent-2); color: #fff5f0; }
+.badge:hover { background-color: var(--accent-2); color: var(--text-dark); }
 body > nav {
   z-index: 100;
 }
@@ -313,9 +313,10 @@ footer p {
 }
 .contact-links p a { color: var(--primary); }
 .contact-links p:hover,
-.contact-links p:hover a { background-color: var(--accent-2); color: #fff5f0; }
+.contact-links p:hover,
+.contact-links p:hover a { background-color: var(--accent-2); color: var(--text-dark); }
 #contact .contact-links p a { color: var(--primary); }
-#contact .contact-links p:hover a { color: #fff5f0; }
+#contact .contact-links p:hover a { color: var(--text-dark); }
 .skill-level {
   display: flex;
   align-items: center;
