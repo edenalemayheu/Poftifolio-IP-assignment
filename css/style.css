@@ -123,12 +123,13 @@ input[type='file'], input[type='color'], input[type='range'], textarea, select {
   max-width: 38rem;
   margin: .3rem 0 1rem;
   padding: .65rem;
-  border: 1px solid #b8c9c0;
+  border: 1.5px solid var(--line);
   border-radius: .35rem;
-  background-color: #fff;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
 }
 input[type='radio'], input[type='checkbox'] { display: inline; width: auto; }
-input:focus, textarea:focus, select:focus { outline: 3px solid rgba(231, 174, 75, .55); border-color: var(--green); }
+input:focus, textarea:focus, select:focus { outline: 3px solid rgba(232, 96, 122, .35); border-color: var(--accent-2); }
 textarea { resize: vertical; }
 table { width: 100%; margin: 1rem 0; border-collapse: collapse; }
 th, td { padding: .65rem; border: 1px solid var(--line); text-align: left; }
@@ -226,8 +227,8 @@ a.back-to-top {
   position: absolute;
   top: 0.75rem;
   right: 0.75rem;
-  background-color: hsl(37, 91%, 55%);
-  color: #22313f;
+  background-color: var(--gold);
+  color: var(--text-on-gold);
   font-size: 0.75rem;
   padding: 0.2rem 0.6rem;
   border-radius: 1rem;
