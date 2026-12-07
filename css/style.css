@@ -161,3 +161,13 @@ dialog::backdrop { background-image: linear-gradient(rgba(10, 30, 28, .7), rgba(
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms; }
 }
+
+/* ==========================================
+Chapter 3 Part II
+========================================== */
+/* ---------- Lab 21: Float and overflow ---------- */
+.screenshot {
+  float: left;
+  width: 45%;
+  margin: 0 1.5rem 1rem 0; /* space on the right and below, where the text is */
+}
