@@ -300,3 +300,9 @@ footer p {
 .project-grid .card {
   margin: 0; /* the gap does the spacing now */
 }
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
