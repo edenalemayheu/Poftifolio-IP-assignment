@@ -14,6 +14,7 @@
   --blush: #ffd9e0;
   --text-dark: #3b1c2c;
   --text-light: #7a5566;
+  --text-on-gold: #5a1236;
   --bg-body: #fff5f0;
   --bg-white: #fffdfb;
   --bg-soft: #ffe9e4;
@@ -51,9 +52,9 @@ header img { object-fit: cover; border-radius: 50%; }
 header .tagline { color: #fff5f0; letter-spacing: .04em; }
 nav a { color: #fff5f0; font-weight: 700; text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
-.btn { color: #fff; background-color: var(--green); border: 1px solid var(--green); }
-.btn-secondary { color: var(--green-dark); background-color: #fff; }
-.hire-me { background-color: var(--gold); border-color: var(--gold); color: var(--ink); }
+.btn { color: var(--text-on-gold); background-color: var(--gold); border: 1px solid var(--gold); font-weight: 700; }
+.btn-secondary { color: var(--accent); background-color: var(--bg-white); border: 2px solid var(--accent); }
+.hire-me { background-color: var(--gold); border-color: var(--gold); color: var(--text-on-gold); }
 .card { background-color: var(--surface); border: 1px solid var(--line); }
 #contact { color: #fff; background-color: var(--green-dark); }
 #contact h2, #contact a { color: #fff; }
@@ -82,7 +83,8 @@ a:link { text-decoration-thickness: .08em; }
 a:visited { color: #5e4c7b; }
 a:hover { color: #a14e17; }
 a:active { color: #8f321e; }
-.btn:hover, .btn:focus-visible { filter: brightness(.9); }
+.btn:hover, .btn:focus-visible { background-color: var(--coral); border-color: var(--coral); color: #fff; }
+.btn-secondary:hover, .btn-secondary:focus-visible { background-color: var(--blush); color: var(--accent); }
 .card:hover { box-shadow: 0 .65rem 1.5rem rgba(23, 37, 42, .12); }
 .card:first-child { margin-top: .5rem; }
 blockquote::first-line { color: var(--green-dark); }
