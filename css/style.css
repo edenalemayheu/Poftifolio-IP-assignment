@@ -291,3 +291,12 @@ footer p {
   align-items: center;
   gap: 1rem;
 }
+/* ---------- Lab 24: Grid ---------- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.project-grid .card {
+  margin: 0; /* the gap does the spacing now */
+}
