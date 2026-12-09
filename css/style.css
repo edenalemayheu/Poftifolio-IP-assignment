@@ -393,3 +393,19 @@ main > article.card:nth-of-type(5n+5) {
   border-top-color: var(--accent-2);
   background-image: linear-gradient(var(--card-overlay), var(--card-overlay)), linear-gradient(160deg, #ffb4a2, var(--accent));
 }
+
+/* ---------- Lab 26: Responsive design ---------- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+fieldset {
+  min-width: 0;
+}
+select,
+textarea {
+  max-width: 100%;
+}
+.table-wrap {
+  overflow-x: auto;
+}
