@@ -526,7 +526,6 @@ nav a {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
