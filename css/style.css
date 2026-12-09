@@ -27,8 +27,8 @@
 }
 body {
   margin: 0;
-  color: var(--text-dark);
-  background: var(--bg-body);
+  color: var(--text);
+  background: var(--bg);
   font-family: 'Outfit', system-ui, sans-serif;
   font-size: 1rem;
   line-height: 1.65;
@@ -40,7 +40,7 @@ h3 { font-size: 1.25rem; }
 h1, h2, h3, h4, blockquote, q { font-family: 'Playfair Display', Georgia, serif; }
 h1 em { font-family: 'Dancing Script', cursive; font-size: 1.15em; font-style: italic; color: var(--gold); }
 p { margin: .65rem 0; }
-blockquote { color: var(--text-light); font-size: 1.15rem; font-style: italic; }
+blockquote { color: var(--muted); font-size: 1.15rem; font-style: italic; }
 code, pre { font-family: Consolas, 'Courier New', monospace; }
 code { padding: .1rem .3rem; border-radius: .25rem; background: var(--bg-soft); }
 pre { overflow-x: auto; padding: 1rem; background: var(--bg-soft); }
@@ -54,10 +54,10 @@ header img { object-fit: cover; border-radius: 50%; }
 header .tagline { color: #fff5f0; letter-spacing: .04em; }
 nav a { color: #fff5f0; font-weight: 700; text-decoration: none; }
 nav a:hover, nav a:focus-visible { text-decoration: underline; }
-.btn { color: var(--text-on-gold); background-color: var(--gold); border: 1px solid var(--gold); font-weight: 700; }
+.btn { color: #22313f; background-color: var(--gold); border: 1px solid var(--gold); font-weight: 700; }
 .btn-secondary { color: var(--accent); background-color: var(--bg-white); border: 2px solid var(--accent); }
-.hire-me { background-color: var(--gold); border-color: var(--gold); color: var(--text-on-gold); }
-.card { background-color: var(--bg-white); border: 1px solid var(--line); border-top: 4px solid var(--accent); }
+.hire-me { background-color: var(--gold); border-color: var(--gold); color: #22313f; }
+.card { background-color: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); }
 #contact { color: #fff5f0; background-color: var(--accent); }
 #contact h2, #contact a { color: #fff5f0; }
 #contact label { color: #fff5f0; }
@@ -173,7 +173,7 @@ aside, .card blockquote {
   background-position: center;
   background-repeat: no-repeat;
 }
-footer { color: var(--bg-body); background-color: var(--primary); }
+footer { color: var(--bg-body); background-color: #22313f; }
 footer a:hover { color: var(--gold); }
 article img, .connect-banner { opacity: .9; transition: opacity .2s ease; }
 article img:hover, .connect-banner:hover { opacity: 1; }
@@ -200,8 +200,8 @@ Chapter 3 Part II
   overflow: auto; /* the card grows to wrap around its floated image */
 }
 pre {
-  background-color: var(--primary);
-  color: var(--bg-body);
+  background-color: #22313f;
+  color: #e4e9f0;
   padding: 1rem;
   overflow: auto;
 }
@@ -209,17 +209,17 @@ pre {
 body > nav {
   position: sticky;
   top: 0;
-  background-color: var(--primary);
+  background-color: var(--primary-dark);
   text-align: center;
   padding: 0.5rem;
-  box-shadow: 0 -1.25rem 0 var(--primary);
+  box-shadow: 0 -1.25rem 0 var(--primary-dark);
 }
 a.back-to-top {
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
   background-color: var(--gold);
-  color: var(--text-on-gold);
+  color: #22313f;
   padding: 0.5rem 1rem;
   font-weight: 600;
 }
@@ -231,7 +231,7 @@ a.back-to-top {
   top: 0.75rem;
   right: 0.75rem;
   background-color: var(--blush);
-  color: var(--primary);
+  color: #22313f;
   border: 1px solid rgba(184, 50, 102, .25);
   font-size: 0.75rem;
   padding: 0.2rem 0.6rem;
@@ -256,8 +256,8 @@ a.back-to-top {
   width: 90%;
   max-width: 420px;
   padding: 2rem;
-  background-color: var(--bg-white);
-  border: 1px solid var(--line);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
   text-align: center;
 }
 nav a:hover {
