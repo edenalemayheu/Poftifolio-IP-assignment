@@ -34,6 +34,7 @@
   --overlay: rgba(255, 255, 255, 0.88);
   --glow: rgba(246, 178, 107, .18);
   --space: 1rem;
+  --radius: 0.5rem;
 }
 body {
   margin: 0;
@@ -121,8 +122,8 @@ header img { max-width: 100%; height: auto; }
 main { max-width: 58rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
 section, aside { display: block; margin: 1.5rem 0; padding: 1.5rem; }
 nav { margin-top: 1.25rem; }
-nav a, .btn { display: inline-block; margin: .25rem; padding: .6rem 1rem; border-radius: .45rem; }
-.card { margin: 1rem 0; padding: 1.25rem; border-radius: .65rem; }
+nav a, .btn { display: inline-block; margin: .25rem; padding: .6rem 1rem; border-radius: var(--radius); }
+.card { margin: 1rem 0; padding: 1.25rem; border-radius: var(--radius); }
 .card img, main img, video, iframe { max-width: 100%; height: auto; }
 .card img { display: block; margin: .8rem auto; border-radius: .5rem; }
 header img { width: 8rem; height: 8rem; }
@@ -269,6 +270,7 @@ a.back-to-top {
   background-color: var(--surface);
   border: 1px solid var(--border);
   text-align: center;
+  border-radius: var(--radius);
 }
 nav a:hover {
   position: relative;
@@ -320,6 +322,7 @@ footer p {
   background-color: var(--blush);
   color: var(--primary);
   border: 1px solid rgba(184, 50, 102, .25);
+  border-radius: var(--radius);
 }
 .contact-links p a { color: var(--primary); }
 .contact-links p:hover,
