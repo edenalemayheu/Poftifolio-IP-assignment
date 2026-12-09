@@ -1,6 +1,7 @@
 /* Eden Alemayehu portfolio styles — Chapter 3 Part I */
 /* Lab 15: Shared external stylesheet; later sections build on this cascade. */
 
+/* ---------- Variables ---------- */
 /* Lab 16: palette, relative units and typography */
 :root {
   color-scheme: light;
@@ -24,6 +25,15 @@
   --hero-a: #6b1a45;
   --hero-b: #b83266;
   --hero-c: #f08a6b;
+  --primary-dark: var(--hero-a);
+  --text: var(--text-dark);
+  --muted: var(--text-light);
+  --bg: var(--bg-body);
+  --surface: var(--bg-white);
+  --border: var(--line);
+  --overlay: rgba(255, 255, 255, 0.88);
+  --glow: rgba(246, 178, 107, .18);
+  --space: 1rem;
 }
 body {
   margin: 0;
@@ -129,8 +139,8 @@ input[type='file'], input[type='color'], input[type='range'], textarea, select {
   padding: .65rem;
   border: 1.5px solid var(--line);
   border-radius: .35rem;
-  background-color: var(--bg-white);
-  color: var(--text-dark);
+  background-color: var(--surface);
+  color: var(--text);
 }
 input[type='radio'], input[type='checkbox'] { display: inline; width: auto; }
 input:focus, textarea:focus, select:focus { outline: 3px solid rgba(232, 96, 122, .35); border-color: var(--accent-2); }
@@ -164,7 +174,7 @@ header {
 }
 aside, .card blockquote {
   background-color: var(--bg-soft);
-  background-image: radial-gradient(ellipse at top left, rgba(246, 178, 107, .18), transparent 72%);
+  background-image: radial-gradient(ellipse at top left, var(--glow), var(--surface) 70%);
 }
 #contact {
   background-color: var(--accent);
