@@ -449,3 +449,27 @@ textarea {
     flex-direction: column;
   }
 }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #f08a6b;
+    --text: #e4e9f0;
+    --muted: #a9b6c6;
+    --bg: #0f1722;
+    --surface: #1b2635;
+    --border: #2c3a4d;
+    --overlay: rgba(15, 23, 34, 0.9);
+    --glow: #3a2e17;
+    --text-dark: #e4e9f0;
+    --text-light: #a9b6c6;
+    --bg-body: #0f1722;
+    --bg-white: #1b2635;
+    --bg-soft: #253245;
+    --line: #2c3a4d;
+    --hero-a: #3b2033;
+    --hero-b: #7a1f4b;
+    --hero-c: #b75d50;
+  }
+  mark {
+    color: var(--text);
+  }
+}
